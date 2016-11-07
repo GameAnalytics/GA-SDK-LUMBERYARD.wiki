@@ -18,3 +18,6 @@ dependencies {
     compile 'com.gameanalytics.sdk:gameanalytics-android:3.2.4'
 }
 ```
+
+<br><br>
+[**NEXT &nbsp;→**](Configure XCode)
