@@ -73,7 +73,7 @@ Using an alternative method it is possible to let the SDK **retrieve the receipt
  EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, AddBusinessEventAutoFectchReceipt, "USD", 999, "Weapon", "SwordOfFire", "Menu");
 ```  
 
-#Without validation
+##Without validation
 This is available on all platforms:
 
 ``` c++
