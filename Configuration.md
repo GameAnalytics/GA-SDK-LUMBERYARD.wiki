@@ -41,31 +41,31 @@ For certain types it is required to define a whitelist containing possible uniqu
     AZStd::vector<string> list;
     list.push_back("gems");
     list.push_back("gold");
-    gameanalytics::GameAnalytics::configureAvailableResourceCurrencies(list);
+    EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, ConfigureAvailableResourceCurrencies, list);
 }
 {
     std::vector<std::string> list;
     list.push_back("boost");
     list.push_back("lives");
-    gameanalytics::GameAnalytics::configureAvailableResourceItemTypes(list);
+    EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, ConfigureAvailableResourceItemTypes, list);
 }
 {
     std::vector<std::string> list;
     list.push_back("ninja");
     list.push_back("samurai");
-    gameanalytics::GameAnalytics::configureAvailableCustomDimensions01(list);
+    EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, ConfigureAvailableCustomDimensions01, list);
 }
 {
     std::vector<std::string> list;
     list.push_back("whale");
     list.push_back("dolphin");
-    gameanalytics::GameAnalytics::configureAvailableCustomDimensions02(list);
+    EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, ConfigureAvailableCustomDimensions02, list);
 }
 {
     std::vector<std::string> list;
     list.push_back("horde");
     list.push_back("alliance");
-    gameanalytics::GameAnalytics::configureAvailableCustomDimensions03(list);
+    EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, ConfigureAvailableCustomDimensions03, list);
 }
 ```
 <br>
