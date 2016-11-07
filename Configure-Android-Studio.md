@@ -1,0 +1,20 @@
+Click [here](http://docs.aws.amazon.com/lumberyard/latest/userguide/android-studio-create-lumberyard-project.html) to see how to create a Lumberyard Project for Android Studio.
+
+###Project build.gradle (LumberyardAndroidSDK)
+
+Add the following to the **repositories** secion under allprojects:
+
+``` gradle
+maven { url 'http://maven.gameanalytics.com/release' }
+```
+
+###[PROJECT_NAME]Launcher build.gradle
+
+Add the following:
+
+``` gradle
+dependencies {
+    // use latest version instead version number in this example
+    compile 'com.gameanalytics.sdk:gameanalytics-android:3.2.4'
+}
+```
