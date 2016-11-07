@@ -22,7 +22,7 @@ Read more about retrieving these needed fields at the Google documentation [here
 <br>
 Add a business event when an in-app purchase is completed (Google Play Store only supported at the moment).
 ``` c++
-gameanalytics::GameAnalytics::addBusinessEvent("USD", 1000, "item", "id", "cart", "[receipt]", "[signature]");
+EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, AddBusinessEventWithReceipt, "USD", 1000, "item", "id", "cart", "[receipt]", "[signature]");
 ```
 
 <br>
@@ -45,7 +45,7 @@ If the receipt/signature is **null** (or is an invalid receipt) then it will be 
 ####Business event with receipt
 When an in-app purchase is completed call the following method.
 ``` c++
- gameanalytics::GameAnalytics::addBusinessEvent("USD", 999, "Weapon", "SwordOfFire", "Menu", "[receipt]"];
+ EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, AddBusinessEventWithReceipt, "USD", 999, "Weapon", "SwordOfFire", "Menu", "[receipt]");
 ```
 
 <br>
@@ -70,7 +70,14 @@ Using an alternative method it is possible to let the SDK **retrieve the receipt
 > Using this method on **iOS6.x** devices will cause the business event to be ignored. When supporting iOS6 you should retrieve and specify receipt manually.
 
 ``` c++
- gameanalytics::GameAnalytics::addBusinessEventAndAutoFetchReceipt("USD", 999, "Weapon", "SwordOfFire", "Menu");
+ EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, AddBusinessEventAutoFectchReceipt, "USD", 999, "Weapon", "SwordOfFire", "Menu");
+```  
+
+#Without validation
+This is available on all platforms:
+
+``` c++
+ EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, AddBusinessEvent, "[currency]", [amount], "[itemType]", "[itemId]", "[cartType]");
 ```  
 
 <br>
