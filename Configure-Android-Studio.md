@@ -10,7 +10,7 @@ maven { url 'http://maven.gameanalytics.com/release' }
 
 ###[PROJECT_NAME]Launcher build.gradle
 
-Add the following:
+Add the following anywhere in the root of the build.gradle file:
 
 ``` gradle
 dependencies {
