@@ -19,5 +19,7 @@ dependencies {
 }
 ```
 
+You can find the latest version of the Android library [here](https://github.com/GameAnalytics/GA-SDK-ANDROID).
+
 <br><br>
 [**NEXT &nbsp;→**](Configure XCode)
