@@ -1,4 +1,4 @@
-Call this method to initialize using the **game key** and **game secret** for your game. 
+Call this method to initialize using the **game key** and **secret key** for your game. 
 
 ``` c++
 // Initialize
