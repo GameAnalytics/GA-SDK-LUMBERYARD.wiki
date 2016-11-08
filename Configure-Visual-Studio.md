@@ -1,4 +1,4 @@
-Nothing to configure everything should just work out-of-the-box.
+Nothing to configure everything should just work out-of-the-box. 😄 
 
 <br><br>
 [**NEXT &nbsp;→**](Using the SDK)
