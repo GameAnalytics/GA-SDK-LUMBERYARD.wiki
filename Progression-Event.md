@@ -8,6 +8,11 @@ Add a progression **start** event.
 EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, AddProgressionEvent, GameAnalytics::Start, "world01", "stage01", "level01");
 ```
 
+Add a progression **complete** event.
+``` c++
+EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, AddProgressionEventWithScore, GameAnalytics::Complete, "world01", "stage01", "level01", 1000);
+```
+
 It is not required to use all 3 if your game does not have them.<br>
 * progression01
 * progression01 and progression02
