@@ -30,7 +30,7 @@ EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, AddResourceEvent, GameAnalyti
 
 Field         | Type    | Description | Example
 :------------ | :------- | :------------- | :-----------
-flowType      | enum    | A defined enum for sourcing and sinking resources. | gameanalytics::EGAResourceFlowType::Sink
+flowType      | enum    | A defined enum for sourcing and sinking resources. | GameAnalytics::Sink
 currency      | string  | The resource type/currency to track. Has to be one of the [configured available resource currencies](Configuration).<br>This string can only contain [A-Za-z] characters. | Gems, BeamBoosters, Coins
 amount        | float   | Amount sourced or sinked. 0 or negative numbers are not allowed. | 100.0
 itemType      | string  | For **sink** events it can describe an item category you are buying (Weapons) or a place (Gameplay) the currency was consumed. For **source** events it can describe how the currency was gained. For example "IAP" (for in-app purchase) or from using another currency (Gems). Has to be one of the [configured available itemTypes](Configuration). | Weapons, IAP, Gameplay, Boosters 
