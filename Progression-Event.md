@@ -24,8 +24,8 @@ Field         | Type     | Description | Example
 :------------ | :------- | :------------- | :-----------
 progressionStatus    | enum     | Status of added progression | GameAnalytics::Start GameAnalytics::Fail GameAnalytics::Complete
 progression01        | string   | Required progression location. | World01 
-progression02        | string   | Not required. Use if needed. | Stage01
-progression03        | string   | Not required. Use if needed. | Level01
+progression02        | string   | Not required. Use if needed or else set to empty string. | Stage01
+progression03        | string   | Not required. Use if needed or else set to empty string. | Level01
 score                | integer  | An optional score when a user **completes** or **fails** a progression attempt. | 1023
 
 <br>
