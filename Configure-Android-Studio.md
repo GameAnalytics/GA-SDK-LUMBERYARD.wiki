@@ -2,7 +2,7 @@ Click [here](http://docs.aws.amazon.com/lumberyard/latest/userguide/android-stud
 
 ###Project build.gradle (LumberyardAndroidSDK)
 
-Add the following to the **repositories** secion under allprojects:
+Add the following to the **repositories** section under allprojects:
 
 ``` gradle
 maven { url 'http://maven.gameanalytics.com/release' }
