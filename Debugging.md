@@ -33,11 +33,11 @@ This can result in a lot of text. When troubleshooting/debugging events it is th
 Troubleshooting example.
 ``` c++
  // enable verbose log
- gameanalytics::GameAnalytics::setEnabledVerboseLog(true);
+ EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, SetEnabledVerboseLog, true);
  // add event you need to troubleshoot / inspect
- gameanalytics::GameAnalytics::addDesignEvent("Some:Event", 100);
+ EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, AddDesignEventWithValue, "Some:Event", 100);
  // disable verbose log 
- gameanalytics::GameAnalytics::setEnabledVerboseLog(false);
+ EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, SetEnabledVerboseLog, false);
 
 ```
 
