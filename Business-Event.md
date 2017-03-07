@@ -34,12 +34,27 @@ amount           | integer | Amount in **cents**. | 99 is 0.99$
 itemType         | string  | The type / category of the item. | GoldPacks
 itemId           | string  | Specific item bought. | 1000GoldPack
 cartType         | string  | The game location of the purchase. <br>Max 10 unique values. | EndOfLevel
-receipt          | base64 string  | The transaction receipt. Null allowed. | null
+receipt          | string  | The transaction receipt. Null allowed. | null
 signature        | base64 string  | The transaction receipt signature. Null allowed. | null
 
 
 <br>
 If the receipt/signature is **null** (or is an invalid receipt) then it will be submitted to the GA server but will register as **not validated**. 
+
+###Android receipt json schema
+
+```
+{
+    "orderId": "<order_id>",
+    "packageName": "<package_name>",
+    "productId": "<product_id>",
+    "purchaseTime": 1484080095335,
+    "purchaseState": 0,
+    "purchaseToken": "<purchase_token>"
+}
+```
+
+The encoding of the receipt will be done by the GameAnalytics native Android library.
 
 ##iOS
 ####Business event with receipt
