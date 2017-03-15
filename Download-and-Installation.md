@@ -7,5 +7,6 @@
 - Open a command line window and navigate to **[Lumberyard root directory]\dev** and run: **lmbr_waf configure** 
 - Build Lumberyard using for example: **lmbr_waf build_win_x64_profile -p all**
 
-<br><br>
-[**NEXT &nbsp;→**](Configure Android Studio)
+&nbsp;
+
+[**NEXT &nbsp;→**](Configure-Android-Studio)
