@@ -6,9 +6,12 @@ Documentation for the GameAnalytics SDK for **Lumberyard**.
 > Do you have your game registered at the GameAnalytics website?  
 > Head over [here](http://go.gameanalytics.com/signup) and get your game keys!
 
-<br>
-For more information about the **GameAnalytics** service please read our [support](http://support.gameanalytics.com/hc) pages.<br>
+&nbsp;
+
+For more information about the **GameAnalytics** service please read our [support](http://support.gameanalytics.com/hc) pages.
+
 If you have any feedback / questions / bugreports then please do not hesitate to [contact](http://support.gameanalytics.com/hc/en-us/requests/new) our friendly support ninjas. :couple: 
 
-<br><br>
-[**NEXT &nbsp;→**](Download and Installation)
+&nbsp;
+
+[**NEXT &nbsp;→**](Download-and-Installation)
