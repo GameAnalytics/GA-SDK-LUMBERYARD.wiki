@@ -8,7 +8,8 @@ During the game it is possible to set information about your users that will the
 > These user values will persist cross session/game-launch.<br>
 > Set them to nil to reset.
 
-<br>
+&nbsp;
+
 Set gender.
 ``` c++
 EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, SetGender, GameAnalytics::Female);
@@ -24,7 +25,7 @@ Set Facebook ID.
 EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, SetFacebookId, "123456789012345");
 ```
 
-<br>
+&nbsp;
 
 Field        | Type     | Description | Example 
 :------------| :------- | :------------- | :---------
@@ -32,10 +33,6 @@ gender       | string   | Gender of player. | GameAnalytics::Female,  GameAnalyt
 birthYear    | integer   | The year the player was born. | 1980
 facebookId   | string   | Facebook Id of the player. | 123456789012345
 
-<!--
-<br>
-> :information_source:  
-> Read more about user information [here](www.gameanalytics.com)
--->
-<br><br>
+&nbsp;
+
 [**NEXT &nbsp;→**](Debugging)
