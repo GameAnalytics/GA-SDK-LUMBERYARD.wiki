@@ -9,7 +9,8 @@ EBUS_EVENT(GameAnalytics::GameAnalyticsRequestBus, Initialize, "[game key]", "[s
 > Don't have any keys yet?<br>
 > Head over [here](http://go.gameanalytics.com/signup) and register your game at the GameAnalytics website!
 
-<br>
+&nbsp;
+
 Below is a common example of the code placed in the **GameInit** method.
 
 ``` c++  
@@ -66,5 +67,6 @@ namespace LYGame
 }
 ```
 
-<br><br>
-[**NEXT &nbsp;→**](About Events)
+&nbsp;
+
+[**NEXT &nbsp;→**](About-Events)
