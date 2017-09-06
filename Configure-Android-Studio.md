@@ -8,7 +8,7 @@ Add the following to the **repositories** section under allprojects:
 maven { url 'http://maven.gameanalytics.com/release' }
 ```
 
-### [PROJECT_NAME]Launcher/build.gradle
+### LumberyardAndroidSDK/[PROJECT_NAME]Launcher/build.gradle
 
 Add the following anywhere in the root of the build.gradle file:
 
