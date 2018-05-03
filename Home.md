@@ -1,17 +1,3 @@
 ![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) GA-SDK-LUMBERYARD
 ==================================
-Documentation for the GameAnalytics SDK for **Lumberyard**.
-
->:bulb:  
-> Do you have your game registered at the GameAnalytics website?  
-> Head over [here](http://go.gameanalytics.com/signup) and get your game keys!
-
-&nbsp;
-
-For more information about the **GameAnalytics** service please read our [support](http://support.gameanalytics.com/hc) pages.
-
-If you have any feedback / questions / bugreports then please do not hesitate to [contact](http://support.gameanalytics.com/hc/en-us/requests/new) our friendly support ninjas. :couple: 
-
-&nbsp;
-
-[**NEXT &nbsp;→**](Download-and-Installation)
+The documentation has moved to [here](https://gameanalytics.com/docs/lumberyard-sdk) now.
